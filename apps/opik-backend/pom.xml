@@ -77,7 +77,7 @@
             <dependency>
                 <groupId>org.apache.httpcomponents.core5</groupId>
                 <artifactId>httpcore5</artifactId>
-                <version>5.3.4</version>
+                <version>5.4.3</version>
             </dependency>
             <dependency>
                 <groupId>net.minidev</groupId>
@@ -114,7 +114,7 @@
         <dependency>
             <groupId>software.amazon.jdbc</groupId>
             <artifactId>aws-advanced-jdbc-wrapper</artifactId>
-            <version>2.6.0</version>
+            <version>2.6.5</version>
         </dependency>
         <dependency>
             <groupId>io.dropwizard</groupId>
@@ -223,7 +223,7 @@
         <dependency>
             <groupId>org.apache.httpcomponents.client5</groupId>
             <artifactId>httpclient5</artifactId>
-            <version>5.5</version>
+            <version>5.6.4</version>
         </dependency>
         <dependency>
             <groupId>org.mvel</groupId>
@@ -280,7 +280,7 @@
         <dependency>
             <groupId>org.apache.tika</groupId>
             <artifactId>tika-core</artifactId>
-            <version>3.2.0</version>
+            <version>3.2.2</version>
         </dependency>
 
         <!-- Test -->
